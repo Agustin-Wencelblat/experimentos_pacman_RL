@@ -1,7 +1,6 @@
 # Pacman RL: ¿qué aprende el agente? DQN vs PPO frente a distintos fantasmas
 
-Proyecto final de Aprendizaje por Refuerzo (grupo de 5). Este repo reúne el entorno de Pacman, el código de entrenamiento
-y los **tres experimentos de generalización a fantasmas** (DQN vs PPO).
+Parte del proyecto final de Aprendizaje por Refuerzo. Este repo reúne el entorno de Pacman, el código de entrenamiento y los **tres experimentos de generalización a fantasmas** (DQN vs PPO).
 
 ## Entorno
 
